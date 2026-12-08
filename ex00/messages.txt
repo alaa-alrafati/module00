@@ -25,7 +25,7 @@ MESSAGE 2
 
 - Result: The AI gave me some dinner ideas, but it didn't ask me about details like how many people will eat, the kind of dinner, etc.
 
-- Improved prompt: dinner idea, a meal for a household of 4, including 2 children, quick to make between two moving boxes Present them in a clean bulleted list with preparation time and key ingredients.
+- Improved prompt: dinner idea, a meal for a household of 4, including 2 children, quick to make between two moving boxes, Present them in a clean bulleted list with preparation time and key ingredients.
 
 - Result: The output is way more helpful, clear, and aligned with my constraints, it gave me fast, kid-friendly meals with exact preparation times and simple ingredients.
 
