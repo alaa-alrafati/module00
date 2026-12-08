@@ -1,0 +1,44 @@
+MESSAGE 1
+- Tool used: Gimini.
+
+- Original prompt: write me an email for my boss.
+
+- Result:The AI gave me a generic email template without asking me for any details or what the email is actually about.
+
+- Improved prompt: 
+Write a polite, professional email to my manager, Marek. I am a Project Manager at Lumio, and I am relocating with my partner and two young children (ages 9 and 6) from Ursa Minor Beta to Magrathea in 5 weeks for the company's headquarters move.
+Ask him for the practical details of the move, specifically:
+- The exact departure date and time.
+- What I need to prepare before leaving.
+- What relocation expenses and support are covered by the company (especially regarding moving with a family).
+- How we will handle the transition alongside the AUBE lamp range launch for Bazar Betelgeuse in 6 weeks.
+Give me the result in email block.
+
+- Result: The result is much more professional, clear, and aligned with the goal of the email.
+
+- What made the difference: Because I gave the AI more details about what I wanted, the result is much more professional, clear and aligned with the goal of the email.
+
+MESSAGE 2
+- Tool used: Gimini.
+
+- Original prompt: dinner idea.
+
+- Result: The AI gave me some dinner ideas, but it didn't ask me about details like how many people will eat, the kind of dinner, etc.
+
+- Improved prompt: dinner idea, a meal for a household of 4, including 2 children, quick to make between two moving boxes Present them in a clean bulleted list with preparation time and key ingredients.
+
+- Result: The output is way more helpful, clear, and aligned with my constraints, it gave me fast, kid-friendly meals with exact preparation times and simple ingredients.
+
+- What made the difference: When I gave it more details—like how many people would eat, mentioning that there are 2 children so the dinner would be suitable for them, and specifying that the meal should be quick—the result became much better.
+
+MESSAGE 3
+- Tool used: Gimini.
+
+- Original prompt: explain pensions
+- Result: The AI explained what a pension is in a good way, but it was a little too complicated for a kid.
+
+- Improved prompt: explain pensions simply to my 9-year-old, who is asking me why  his grandmother doesn't work any more.
+
+- Result: The explanation became much clearer and easier for a child to understand.
+
+- What made the difference: Because I specified that the explanation was for a child and gave the AI more context about the situation, the result was great.
